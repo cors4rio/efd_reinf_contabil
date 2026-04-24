@@ -1,0 +1,27 @@
+# Credenciais — NUNCA versionar
+.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Relatórios gerados
+output/
+*.xlsx
+
+# Logs e debug
+logs_found.txt
+debug_query.txt
+*.log
+
+# IDE / Sistema
+.antigravity/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
